@@ -1,0 +1,8 @@
+{
+  "name": "claimtrace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local evidence workbench for checking claims before sharing",
+  "scripts": {"test": "node --test core.test.cjs", "evaluate": "node train.cjs", "start": "node server.cjs"},
+  "license": "MIT"
+}

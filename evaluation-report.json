@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-12-01T18:06:48.294Z",
+  "task": "checkable statement versus opinion / instruction / social text",
+  "data": "AI-assisted author-written synthetic examples; not a naturalistic or independently annotated benchmark",
+  "training": 90,
+  "evaluation": 30,
+  "exactSentenceOverlap": 0,
+  "threshold": 0.5,
+  "confusionMatrix": {
+    "row": "actual",
+    "column": "predicted",
+    "order": [
+      "context",
+      "checkable"
+    ],
+    "values": [
+      [
+        15,
+        0
+      ],
+      [
+        0,
+        15
+      ]
+    ]
+  },
+  "accuracy": 1,
+  "precision": 1,
+  "recall": 1,
+  "f1": 1,
+  "errors": [],
+  "limitations": [
+    "Small synthetic dataset in English and Chinese.",
+    "Train and evaluation share an author and broad style, so scores likely overestimate real-world performance.",
+    "Checkability is not truth; the model cannot verify sources, dates, causation, or accuracy.",
+    "The normalized model score is not a calibrated probability."
+  ]
+}
